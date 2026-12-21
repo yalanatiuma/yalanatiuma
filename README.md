@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Yalanati Uma - AI and Data Science Banner">
+</p>
 # Hi, I'm Yelanati Uma 👋
 
 ### Aspiring AI/ML Engineer | Data Science Enthusiast
