@@ -21,11 +21,15 @@ I'm interested in building practical solutions using Machine Learning, Python, D
 - **Cloud & DevOps:** AWS, Docker, Jenkins, Git
 - **Tools:** VS Code, Google Colab, Jupyter Notebook
 
-### 📂 Projects
-- Fake Job Recruitment Detection using Machine Learning
-- RAG-based PDF Question Answering System
-- AI-Based Content Marketing
-- AWS DevOps Deployment Projects
+
+### 📂 Featured Projects
+
+- [AI-Based Content Marketing](https://github.com/yalaniatuma/AI_Based_Content_Marketing)
+- [DevOps Project - Zomato](https://github.com/yalaniatuma/DevOps-Project-Zomato)
+- [Hotstar App](https://github.com/yalaniatuma/Hotstar-App)
+- [Rocketride Server](https://github.com/yalaniatuma/rocketrider-server)
+- [Jenkins Java Project](https://github.com/yalaniatuma/jenkins-java-project)
+
 
 ### 🎯 Goals
 - Build practical AI/ML projects.
