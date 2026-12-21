@@ -41,7 +41,7 @@ I'm interested in building practical solutions using Machine Learning, Python, D
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/yalaniatuma
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: www.linkedin.com/in/uma-yalanati-88365a37a
 
 ---
 ⭐ Always learning, building and improving!
