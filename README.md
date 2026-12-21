@@ -24,13 +24,28 @@ I'm interested in building practical solutions using Machine Learning, Python, D
 - **Tools:** VS Code, Google Colab, Jupyter Notebook
 
 
-### 📂 Featured Projects
+## 📂 Featured Projects
 
-- [AI-Based Content Marketing](https://github.com/yalanatiuma/AI_Based_Content_Marketing)
-- [DevOps Project - Zomato](https://github.com/yalanatiuma/DevOps-Project-Zomato)
-- [Hotstar App](https://github.com/yalanatiuma/Hotstar-App)
-- [Rocketride Server](https://github.com/yalanatiuma/rocketrider-server)
-- [Jenkins Java Project](https://github.com/yalanatiuma/jenkins-java-project)
+### 1. Student Performance Analysis
+- Analysed student marks and attendance using Python, Pandas and NumPy.
+- Calculated student averages and classified performance into categories.
+- Created visualizations using Matplotlib and Seaborn.
+- [View Project](https://github.com/yalanatiuma/Student_Performance_Analysis)
+
+### 2. AI-Based Content Marketing
+[View Project](https://github.com/yalanatiuma/AI_Based_Content_Marketing)
+
+### 3. DevOps Project - Zomato
+[View Project](https://github.com/yalanatiuma/DevOps-Project-Zomato)
+
+### 4. Hotstar App
+[View Project](https://github.com/yalanatiuma/Hotstar-App)
+
+### 5. Rocketride Server
+[View Project](https://github.com/yalanatiuma/rocketrider-server)
+
+### 6. Jenkins Java Project
+[View Project](https://github.com/yalanatiuma/jenkins-java-project)
 
 
 ### 🎯 Goals
